@@ -14,5 +14,6 @@ public class sumUsingLoop {
         System.out.print("Enter the Number = ");
         int n = sc.nextInt();
         System.out.print("Result is = "+sums(n));
+        sc.close();
     }
 }

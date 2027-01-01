@@ -8,8 +8,8 @@ public class headTailRecursion {
     }
     public static void tail(int n) {
         if(n > 0) {
+            System.out.print("Enter Value of a = ");
             head(n-1);
-            System.out.println(n);
         }
     }
     public static void main(String[] args) {

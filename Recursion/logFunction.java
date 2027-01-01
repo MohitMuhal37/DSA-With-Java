@@ -2,6 +2,7 @@ import java.util.Scanner;
 
 public class logFunction {
     
+    // Time complexity O(logn)
     public static int logLoop(int a, int b) {
         int count = 0;
         while(a > 1) {

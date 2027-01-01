@@ -1,6 +1,12 @@
 import java.util.Scanner;
 
 public class power {
+
+    public static int powRec(int a, int b) {
+        if(a == 0 || b == 0) 
+           return 1;
+        return a*powRec(a, b-1); 
+    }
     
     public static int powLoop(int a, int b) {
         int product = 1;
@@ -17,6 +23,7 @@ public class power {
         System.out.print("Enter Value of b = ");
         int b = sc.nextInt();
         System.out.println("Result of pow fnx is = "+powLoop(a, b));
+        System.out.println("Result of pow fnx is = "+powRec(a, b));
         sc.close();
     }
 }

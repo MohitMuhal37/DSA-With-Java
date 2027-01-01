@@ -6,10 +6,10 @@ public class recursivePerm {
         }else{
             for(int i = 0; i < str.length(); i++) {
             char ch = str.charAt(i);
-            ans = ans+ch;
+            // ans = ans+ch;
             String left = str.substring(0,i);
             String right = str.substring(i+1);
-            permutation(ans,left+right);
+            permutation(ans+ch,left+right);
             }
         }
     }

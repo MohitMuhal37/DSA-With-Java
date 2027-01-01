@@ -1,0 +1,20 @@
+public class recursivePerm {
+    
+    public static void permutation(String ans, String str) {
+        if(str.length() == 0) {
+            System.out.println(ans);
+        }else{
+            for(int i = 0; i < str.length(); i++) {
+            char ch = str.charAt(i);
+            ans = ans+ch;
+            String left = str.substring(0,i);
+            String right = str.substring(i+1);
+            permutation(ans,left+right);
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        permutation("", "abc");
+    }
+}
